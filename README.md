@@ -1,0 +1,2 @@
+# training
+personal programming exercises
